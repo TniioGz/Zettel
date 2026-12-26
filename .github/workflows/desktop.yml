@@ -14,7 +14,17 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - name: Fetch exact revision from public repository
+        shell: bash
+        run: |
+          set -eu
+          format=sha1
+          if [ "${#GITHUB_SHA}" = 64 ]; then format=sha256; fi
+          git init --object-format="$format" .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags origin "$GITHUB_REF"
+          git checkout --detach "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -47,7 +57,17 @@ jobs:
   macos:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Fetch exact revision from public repository
+        shell: bash
+        run: |
+          set -eu
+          format=sha1
+          if [ "${#GITHUB_SHA}" = 64 ]; then format=sha256; fi
+          git init --object-format="$format" .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags origin "$GITHUB_REF"
+          git checkout --detach "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - run: bash build.sh
       - run: ditto -c -k --keepParent build/Zettel.app Zettel-macOS.zip
       - uses: actions/upload-artifact@v4
