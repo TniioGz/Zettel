@@ -43,12 +43,10 @@ La interfaz usa Space Grotesk bajo la licencia SIL Open Font License incluida en
 
 **Autor original de Zettel** · [TniioGz](https://github.com/TniioGz) · © 2026
 
-El software original de Zettel se distribuye bajo la [licencia zlib](LICENSE). Cualquier persona puede usarlo, modificarlo y redistribuirlo, incluso con fines comerciales.
+Zettel se distribuye bajo una [licencia personalizada de uso no comercial](LICENSE).
 
-- Respeta la autoría original. Puedes atribuirte tus propios cambios, pero no la creación de Zettel.
-- Si compartes el código modificado, identifica claramente tu versión como modificada.
-- Conserva íntegro el aviso de licencia en toda distribución del código fuente.
+Puedes usar, modificar y compartir Zettel gratuitamente con fines no comerciales. Al redistribuirlo, incluye la licencia completa y conserva el crédito a **TniioGz**. Si compartes una versión modificada, identifícala y describe tus cambios.
 
-Se agradece mencionar a Zettel en la documentación de los productos derivados. Ese reconocimiento es opcional.
+No se permite vender Zettel, monetizarlo ni usarlo con fines comerciales sin autorización previa y expresa por escrito de TniioGz. Esta condición también se aplica a las versiones modificadas.
 
-Space Grotesk conserva su [licencia SIL Open Font License 1.1](OFL.txt). La licencia de Zettel no se aplica a tus notas ni a los retratos que importes.
+Space Grotesk conserva su [licencia SIL Open Font License 1.1](OFL.txt). Tus notas y retratos no forman parte de la licencia de Zettel.
