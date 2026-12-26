@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: LicenseRef-Zettel-NonCommercial-1.0
 import AppKit
 func drawHelmet(_ color:NSColor) {
     color.setFill()

@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: LicenseRef-Zettel-NonCommercial-1.0
 set -eu
 cd "$(dirname "$0")"
 app=build/Zettel.app/Contents
