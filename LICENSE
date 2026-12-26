@@ -1,13 +1,48 @@
-zlib License
+Licencia de uso no comercial de Zettel, versión 1.0
 
 Copyright (c) 2026 TniioGz
+https://github.com/TniioGz
 
-This software is provided 'as-is', without any express or implied warranty.  In no event will the authors be held liable for any damages arising from the use of this software.
+1. Permisos
 
-Permission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions:
+TniioGz concede a cualquier persona una licencia gratuita, mundial y no
+exclusiva para usar, ejecutar, copiar, estudiar, modificar y redistribuir
+Zettel, en código fuente o en forma compilada, con o sin modificaciones,
+exclusivamente con fines no comerciales y bajo las condiciones siguientes.
 
-     1. The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required.
+2. Prohibición de uso comercial
 
-     2. Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.
+Esta licencia no autoriza el uso de Zettel ni de sus modificaciones con
+la finalidad de obtener una ventaja comercial o una compensación económica,
+directa o indirecta. Esto incluye vender copias, cobrar por el acceso,
+monetizar la aplicación mediante publicidad, integrarla en productos
+o servicios comerciales o usarla para prestar servicios remunerados.
+Ofrecer una copia gratis no convierte por sí solo un uso comercial en
+no comercial. Cualquier uso comercial requiere autorización previa y
+expresa por escrito de TniioGz.
 
-     3. This notice may not be removed or altered from any source distribution.
+3. Autoría y redistribución
+
+Toda copia redistribuida debe incluir esta licencia íntegra, el aviso
+de copyright y el reconocimiento de TniioGz como autor original de Zettel.
+En una distribución binaria pueden incluirse en los recursos de la
+aplicación o en la documentación que la acompaña.
+
+Las versiones modificadas que se compartan deben identificarse como tales
+y describir brevemente los cambios. Puedes atribuirte tus aportes, pero no
+la creación original de Zettel ni presentar tu versión como oficial.
+No puedes conceder permisos comerciales sobre Zettel ni eliminar estas
+condiciones al redistribuirlo, tampoco en versiones modificadas.
+
+4. Alcance
+
+La licencia se aplica a los componentes originales de Zettel. Los recursos
+de terceros conservan sus propias licencias, incluida Space Grotesk bajo
+la SIL Open Font License 1.1 (OFL.txt). Esta licencia no otorga derechos
+sobre las notas ni las imágenes de los usuarios.
+
+5. Garantías
+
+El software se ofrece tal cual, sin garantías. En la medida permitida por
+la legislación aplicable, el titular no responde por daños derivados de su
+uso. Se reservan los derechos no concedidos expresamente.
